@@ -1,0 +1,67 @@
+{
+  "item": {
+    "id": "online.soodok.physics",
+    "restype": "quick_app",
+    "name": "物理实验室",
+    "description": "物理实验室 · 初高中物理实验模拟\n\n17 项参数实验，另有自由接线电路板。\n从串并联、欧姆定律，到凸透镜成像、浮力、斜面效率、抛体运动和单摆。\n\n参数自己调，结果自己看\n调整电源、电阻、物距、入射角等参数，查看多项计算结果。\n先记录一组基准，再修改参数，前后结果并排对比。\n\n自由接线，接错会提示\n从空白接线板开始，连接电源、开关、电阻、电流表和电压表；也可从串联、并联、混联方案开始。短路、表计反接或超量程时会显示提示。\n\n图示可放大，部分实验带演示\n光路图支持放大查看；反射折射、抛体、单摆、回声和重力跳跃带有原理演示。\n\n激活后离线使用\n适配小米手环 9、10、9 Pro、10 Pro。\n\n¥4.50 · 一次性买断\n实验使用简化物理模型；自由接线为软件模拟。",
+    "preview": [
+      "media/01-实验一览.png",
+      "media/04-结果对照.png",
+      "media/02-自由接线.png",
+      "media/03-反射与折射.png"
+    ],
+    "icon": "media/物理实验室-圆形图标-96.png",
+    "cover": "media/物理实验室宣传图.jpg",
+    "author": [
+      {
+        "name": "Soodok",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "爱发电购买",
+      "url": "https://afdian.com/item/3616437c006411f2967852540083324c",
+      "icon": "Money"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.2",
+      "file_name": "downloads/online.soodok.physics.release.1.0.2.rpk",
+      "versionCode": 8
+    },
+    "xmb10nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/online.soodok.physics.release.1.0.2.rpk",
+      "versionCode": 8
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/online.soodok.physics.release.1.0.2.rpk",
+      "versionCode": 8
+    },
+    "xmb11": {
+      "version": "1.0.2",
+      "file_name": "downloads/online.soodok.physics.release.1.0.2.rpk",
+      "versionCode": 8
+    },
+    "xmb11nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/online.soodok.physics.release.1.0.2.rpk",
+      "versionCode": 8
+    },
+    "xmb9": {
+      "version": "1.0.2",
+      "file_name": "downloads/online.soodok.physics.release.1.0.2.rpk",
+      "versionCode": 8
+    },
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "downloads/online.soodok.physics.release.1.0.2.rpk",
+      "versionCode": 8
+    }
+  },
+  "ext": {}
+}
