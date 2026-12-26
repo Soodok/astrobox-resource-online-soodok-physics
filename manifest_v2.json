@@ -11,7 +11,7 @@
       "media/03-反射与折射.png"
     ],
     "icon": "media/物理实验室-圆形图标-96.png",
-    "cover": "media/物理实验室宣传图.jpg",
+    "cover": "media/物理实验室-AstroBox宣传图-1536x1024.jpg",
     "author": [
       {
         "name": "Soodok",
@@ -63,5 +63,7 @@
       "versionCode": 8
     }
   },
-  "ext": {}
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
 }
